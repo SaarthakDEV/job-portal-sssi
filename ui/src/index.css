@@ -1,0 +1,94 @@
+ body {
+          /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+          background:#F2E2B1;
+          min-height: 100vh;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .hero-section {
+          background:#F2E2B1;
+          /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+          color: white;
+          padding: 4rem 0;
+        }
+        
+        .job-card {
+          transition: all 0.3s ease;
+          border-radius: 15px !important;
+        }
+        
+        .job-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+        }
+        
+        .search-card {
+          border-radius: 20px;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary {
+          /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+          background: #C1856D;
+          border: none;
+          transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+          background: #9A3F3F;
+          transform: translateY(-2px);
+          box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-success {
+          /* background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%); */
+          background: #626F47;
+          border: none;
+        }
+        
+        .btn-warning {
+          background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+          border: none;
+        }
+        
+        .form-control {
+          border-radius: 10px;
+          border: 2px solid #e9ecef;
+          transition: all 0.3s ease;
+        }
+        
+        .form-control:focus {
+          border-color: #667eea;
+          box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+        
+        .modal-content {
+          border-radius: 20px;
+          border: none;
+        }
+        
+        .close-btn {
+          background: none;
+          border: none;
+          font-size: 1.5rem;
+          color: #dc3545;
+          cursor: pointer;
+          transition: all 0.3s ease;
+        }
+        
+        .close-btn:hover {
+          transform: scale(1.1);
+          color: #c82333;
+        }
+        
+        .stats-card {
+          /* background: rgba(255, 255, 255, 0.1); */
+          background: #FBF9D1;
+          backdrop-filter: blur(10px);
+          border-radius: 15px;
+          border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .text{
+          color: #393E46;
+        }

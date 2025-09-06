@@ -1,0 +1,7 @@
+/server/.env
+/server/.gitignore
+/server/node_modules
+
+/ui/.env
+/ui/.gitignore
+/ui/node_modules
